@@ -1,0 +1,6 @@
+Title: Lập Trình C
+Author: Nguyễn Văn A
+ReleaseDate: 1995-01-01
+
+--- Content ---
+Nội dung sách Lập Trình C...
